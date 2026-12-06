@@ -1,0 +1,17 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Large dataset files (downloadable via training scripts)
+dataset/
+!dataset/.gitkeep
+
+# Duplicate model format (waste_classifier.h5 is tracked for inference)
+models/waste_classifier.keras
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/

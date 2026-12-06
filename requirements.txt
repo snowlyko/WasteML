@@ -1,0 +1,21 @@
+# WasteML Requirements (Verified on Python 3.10)
+# Deep Learning & Numerical Computing
+tensorflow==2.10.0
+protobuf==3.19.6
+numpy==1.23.5
+
+# Computer Vision & Image Processing
+opencv-python>=4.7.0.72
+pillow>=9.5.0
+
+# User Interface
+streamlit>=1.22.0,<1.24.0
+
+# Evaluation, Metrics & Visualization
+scikit-learn>=1.2.2
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+requests>=2.28.0
+tqdm>=4.65.0
